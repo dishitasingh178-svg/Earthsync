@@ -1,0 +1,8 @@
+{
+  "name": "EarthSync",
+  "description": "AI-powered Multiverse Recovery System designed to detect parallel Earth drift, calculate paradox probabilities, and stabilize local timelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
