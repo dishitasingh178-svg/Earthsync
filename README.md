@@ -53,11 +53,7 @@ EarthSync imagines a future where every decision creates a parallel Earth. When 
 
 ---
 
-## 📷 Preview
 
-(Add screenshots or GIFs here)
-
----
 
 ## 🚀 Getting Started
 
