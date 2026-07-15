@@ -1,4 +1,16 @@
 <div align="center">
+# 👥 Team
+
+## 🏆 Team Name
+
+**Agar Judge Saath Ho** 😄
+
+*"Because every great hackathon deserves a little luck... and a lot of code."*
+
+---
+
+## Team Members
+| **Dishita Singh** | 🧑‍💼 Team Leader • Frontend Developer • UI/UX Designer • AI Integration |
 
 # 🌍 EarthSync
 
